@@ -17,7 +17,7 @@ namespace mission2assignment
             int number = int.Parse(input);
             DiceRoll dr = new DiceRoll(number);
             int[] results = dr.RollDice();
-            //Console.WriteLine("Results: " + string.Join(", ", results));
+            
 
             Dictionary<int, int> frequencies = new Dictionary<int, int>();
 
